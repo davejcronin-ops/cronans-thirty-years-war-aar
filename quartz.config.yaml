@@ -215,10 +215,15 @@ plugins:
       priority: 5
       condition: not-index
   - source: github:quartz-community/comments
-    enabled: false
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: "davejcronin-ops/cronans-thirty-years-war-aar"
+        repoId: "R_kgDOWNgIFg"
+        category: "Announcements"
+        categoryId: "DIC_kwDOWNgIFs4DNF_M"
+        lang: en
     layout:
       position: afterBody
       priority: 10
