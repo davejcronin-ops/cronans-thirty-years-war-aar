@@ -23,4 +23,4 @@ tags:
 > "Quote text here." (p. XX)
 
 ## AARs & Notes Citing This Source
-*[[1619-06-10 Sabalt]]
+*[[1619-06-10 Sablat]]
