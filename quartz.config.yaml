@@ -18,30 +18,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: "Cinzel"
+      body: "Crimson Pro"
+      code: "IBM Plex Mono"
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f6f1e7"       # Warm aged parchment background
+        lightgray: "#e2d7c5"   # Subtle borders & table dividers
+        gray: "#8c7f70"        # Muted dates & graph links
+        darkgray: "#2f2a24"    # Deep sepia-ink body text
+        dark: "#1c1815"        # Crisp ink headings
+        secondary: "#8b1e1e"   # Imperial Crimson for battle links & active nodes
+        tertiary: "#b08d57"    # Antique Brass hover states
+        highlight: "rgba(176, 141, 87, 0.15)"
+        textHighlight: "#e6c77088"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#1a1816"       # Candlelit war-room charcoal background
+        lightgray: "#332e2a"   # Dark wood borders
+        gray: "#8c8275"        # Muted metadata & graph lines
+        darkgray: "#e3dcd2"    # Warm ivory reading text
+        dark: "#f5efe6"        # Bright parchment headings
+        secondary: "#d4af37"   # Habsburg/Swedish Gold for links & active nodes
+        tertiary: "#c84b31"    # Warm Vermilion hover states
+        highlight: "rgba(212, 175, 55, 0.15)"
+        textHighlight: "#8b1e1e88"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
